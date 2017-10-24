@@ -20,27 +20,27 @@ Go to the Project wiki pages and work through the tutorials. Each tutorial is as
 Plot Vinet equation of state of MORB using parameters  
 from Guillot and Sator(2007), run demo2.py for more plots  
 
-    >>> from mumap_fwd import *
-    >>> import matplotlib.pylab as plt
-    >>> rho1=np.linspace(2800.0,4000.0)
-    >>> melt1=Melt(melt_comp=2,rho=rho1)
-    >>> melt1.Melt_EOS.Vinet()
-    >>> plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)
-    >>> plt.show()
+>     from mumap_fwd import *  
+>     import matplotlib.pylab as plt  
+>     rho1=np.linspace(2800.0,4000.0)  
+>     melt1=Melt(melt_comp=2,rho=rho1)  
+>     melt1.Melt_EOS.Vinet()  
+>     plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)  
+>     plt.show()  
 
 ### Example 2:  
 Plot the Vs/V0 as a function of melt fraction. In this case  
 all the melt resides in films of aspect ratio 0.01. This uses the formulation  
 of Walsh, 1969   
 
-    >>> from mumap_fwd import*
-    >>> import matplotlib.pylab as plt
-    >>> phi=np.linspace(1.0e-3,0.15)
-    >>> rock=Poroelasticity(phi=phi)
-    >>> rock.Melt=Melt(rho=3200.0)
-    >>> rock.film(aspect=0.01)
-    >>> plt.plot(rock.meltfrac,rock.vs_over_v0)
-    >>> plt.show()
+>     from mumap_fwd import*  
+>     import matplotlib.pylab as plt  
+>     phi=np.linspace(1.0e-3,0.15)  
+>     rock=Poroelasticity(phi=phi)  
+>     rock.Melt=Melt(rho=3200.0)  
+>     rock.film(aspect=0.01)  
+>     plt.plot(rock.meltfrac,rock.vs_over_v0)  
+>     plt.show()  
 
 ### Example 3:
 Plot Vs/V0 as a function of melt fraction. In this case, the melt geometry  
