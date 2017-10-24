@@ -65,7 +65,9 @@ First, plot the various EOS for peridotites.
 > plt.xlabel('Pressure (GPa)')  
 > plt.ylabel('Density (kg/m3)')  
 > plt.title('Peridotite melt EOS')  
+The plot should look like:
 
+[[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_1_tutorial2.png]]
 Next plot the EOS for basaltic melts.
 
 > \#plot pressure (in GPa) vs density for MORB  
@@ -77,3 +79,7 @@ Next plot the EOS for basaltic melts.
 > plt.ylabel('Density (kg/m3)')  
 > plt.title('MORB EOS')  
 > plt.show()  
+
+The second plot should look like:
+
+[[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_2_tutorial2.png]]
