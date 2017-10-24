@@ -1,4 +1,4 @@
-# MuMaPfwd_
+# MuMaP_fwd
 ## Copyright Saswata Hier-Majumder, 2017
 ## Royal Holloway University of London  
 
