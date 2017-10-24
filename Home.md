@@ -67,3 +67,10 @@ Plot Vs/V0 as a function of melt fraction. In this case, the melt geometry
 is calculated from von Bargen and Waff (1986) and the effective elastic  
 moduli are calculated following Hier-Majumder et al. (2014). Run demo4.py  
 for more information.     
+
+    >>> from mumap import *
+    >>> import matplotlib.pylab as plt
+    >>> phi1=np.linspace(1.0e-3,0.15)
+    >>> rock=Poroelasticity(phi=phi1)
+    >>> rock.tube()
+    >>> plt.show() 
