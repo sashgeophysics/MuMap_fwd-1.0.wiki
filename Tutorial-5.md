@@ -129,22 +129,7 @@ Create the plots
 > plt.plot(Rock2.theta,Rock2.vp_over_v0,'--r',linewidth=4)  
 > plt.ylim(0.5,1.0)  
 
-Labels for the plots
-
-
-> plt.rcParams.update({'font.size': 16})  
-> plt.xlabel('Dihedral angle')  
-> plt.ylabel(r'$V/V_0$')  
-> plt.legend([ r"$\phi = 0.01$", r"$\phi = 0.1$"],loc=4)  
-> plt.text(7.0,0.9,r'\textbf(b)',fontsize=22)  
-> plt.plot(np.linspace(15.0,18.0,10),np.zeros(10)+0.65,'--b',linewidth=4)  
-> plt.plot(np.linspace(15.0,18.0,10),np.zeros(10)+0.63,'--r',linewidth=4)  
-> plt.plot(np.linspace(15.0,18.0,10),np.zeros(10)+0.59,'-b',linewidth=4)  
-> plt.plot(np.linspace(15.0,18.0,10),np.zeros(10)+0.57,'-r',linewidth=4)  
-> plt.text(19.0,0.63,r'$V_P/V_0$')  
-> plt.text(19.0,0.56,r'$V_S/V_0$')  
-
-The finished plot should look like this
+Create annotations and axis labels for the plots. The finished plot should look like this
 
 [[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_2_tutorial5.png]]  
 
@@ -170,15 +155,7 @@ Finally, recalculate the velocity reduction for melt films with an aspect ratio 
 > plt.plot(Rock2.meltfrac,Rock2.vp_over_v0,'--b', linewidth=4)  
 > plt.plot(Rock2.meltfrac,Rock2.vs_over_v0,'--r', linewidth=4)  
 
-Plot the labels  
-
-> plt.rcParams.update({'font.size': 16})  
-> plt.xlabel('Melt fraction')  
-> plt.ylabel(r"$V/V_0$")  
-> plt.legend([r"$V_P/V_0$, film (0.1)", r"$V_S/V_0$, film (0.1)", r"$V_P/V_0$, tube $(20^\mathrm{o})$", r"$V_S/V_0$,   tube (0^\mathrm{o}$)",r"$V_P/V_0$, film (0.01)", r"$V_S/V_0$, film (0.01)"],loc=3)  
-> plt.xlim(0.0,0.1)  
-
-Show the plot  
+Create annotations and show the plot  
 
 > plt.show()  
 
@@ -188,73 +165,4 @@ The plot should look like the following figure
 
 Print out some values at constant melt fractions for comparison between the different models
 
-> print '================================================================='  
-> print 'Bulk and shear Moduli of solid (GPa:)', Rock1.Solid.K/1.0e9\  
->     ,Rock1.Solid.G/1.0e9  
-> print 'Bulk Modulus of Melt (GPa):', np.max(Rock1.Melt.Melt_EOS.K)/1.0e9  
-> print 'Density of solid and melt (kg/m^3):', Rock1.Solid.rho,\  
->     np.max(Rock1.Melt.Melt_EOS.rho)  
-> print '================================================================='  
 
-> \# Calculate some characteristic values  
-> \# For melt tubes  
-> Rock1=Poroelasticity(theta=5.0,phi=0.01)  
-> Rock1.set_contiguity()  
-> Rock1.tube()  
-> Rock2=Poroelasticity(theta=40.0,phi=0.01)  
-> Rock2.set_contiguity()  
-> Rock2.tube()
-> print'==================================================================='  
-> print 'For a dihedral angle and melt fraction of', Rock1.theta, Rock1.meltfrac  
-> print 'Vs/V0 and VP/V0 are:',Rock1.vs_over_v0, Rock1.vp_over_v0  
-> print'==================================================================='  
-> print 'For a dihedral angle and melt fraction of', Rock2.theta, Rock2.meltfrac  
-> print 'Vs/V0 and VP/V0 are:',Rock2.vs_over_v0, Rock2.vp_over_v0  
-> print'==================================================================='  
-
-Now calculate some values for melt films.  
-
-> Rock1=Poroelasticity(theta=20.0,phi=0.01)  
-> Rock1.set_contiguity()  
-> Rock1.tube()  
-> Rock2=Poroelasticity(theta=20.0,phi=0.01)  
-> Rock2.film(aspect=0.1)  
-> Rock3=Poroelasticity(theta=20.0,phi=0.01)  
-> Rock3.film(aspect=0.01)  
-> print'==================================================================='  
-> print 'For a dihedral angle and melt fraction of', Rock1.theta, Rock1.meltfrac  
-> print 'Vs/V0 and VP/V0 are:',Rock1.vs_over_v0, Rock1.vp_over_v0  
-> print'==================================================================='  
-> print 'For a film aspect ratio and melt fraction of', Rock2.aspect, Rock2.meltfrac  
-> print 'Vs/V0 and VP/V0 are:',Rock2.vs_over_v0, Rock2.vp_over_v0  
-> print'==================================================================='  
-> print'==================================================================='  
-> print 'For a film aspect ratio and melt fraction of', Rock3.aspect, Rock3.meltfrac  
-> print 'Vs/V0 and VP/V0 are:',Rock3.vs_over_v0, Rock3.vp_over_v0  
-> print'==================================================================='  
-
-The output should look like:
-
-> =================================================================  
-> Bulk and shear Moduli of solid (GPa:) 130.652620353 67.7113793745  
-> Bulk Modulus of Melt (GPa): 39.9759954306  
-> Density of solid and melt (kg/m^3): 3376.87920264 3000.0  
-> =================================================================  
-> ===================================================================  
-> For a dihedral angle and melt fraction of 5.0 0.01  
-> Vs/V0 and VP/V0 are: 0.963181397387 0.97949262377  
-> ===================================================================  
-> For a dihedral angle and melt fraction of 40.0 0.01  
-> Vs/V0 and VP/V0 are: 0.977922623834 0.985910122156  
-> ===================================================================  
-> ===================================================================  
-> For a dihedral angle and melt fraction of 20.0 0.01  
-> Vs/V0 and VP/V0 are: 0.971017471259 0.982837471477  
-> ===================================================================  
-> For a film aspect ratio and melt fraction of 0.1 0.01  
-> Vs/V0 and VP/V0 are: 0.986091743571 0.98981004531  
-> ===================================================================  
-> ===================================================================  
-> For a film aspect ratio and melt fraction of 0.01 0.01  
-> Vs/V0 and VP/V0 are: 0.904539910984 0.95587341922  
-> ===================================================================  
