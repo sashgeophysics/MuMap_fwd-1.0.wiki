@@ -17,7 +17,58 @@ Parameters
 ## Function __init__
 Initiates the melt geometry class
 theta is the dihedral angle  
-## Function Film
+
+## Function WHM12  
+This function returns the contiguity as a function of
+melt fraction. The dihedral angle, even taken as an input
+is currently not used, as the model of Wimert and
+Hier-Majumder is valid for a constant dihedral angle of
+approximately 30 degrees. Doesn't work well beyond melt
+volume fraction of 0.25.  
+Parameters:  
+>    meltfrac    : melt volume fraction  
+
+Returns:
+
+>    Contiguity  : Fractional area of grain-grain contact  
+
+## Function HMRB06  
+This function returns the two dimensional
+measurement of contiguity from Hier-Majumder
+et al (2006). This is not recommended as it typically
+returns contiguity values higher than the 3D models.   
+Parameters:  
+>     meltfrac    : melt volume fraction
+>     theta       : semidihedral angle  
+Returns:
+>     Contiguity  : Fractional area of grain-grain contact  
+
+## Function VBW86  
+
+This function returns the contiguity
+of a partially molten unit cell as a function
+of melt volume fraction and dihedral angle,
+using the parametrization of von Bargen and
+Waff (1986). Notice that the parameter Agg
+shouldn't become zero at zero melt fraction,
+as erroneously indicated in their article.
+it is fixed by subtracting it from pi to match their
+Figure 10. Doesn't work
+beyond melt volume fraction of 0.18.   
+
+Parameters:  
+>     meltfrac    : melt volume fraction
+>     theta       : semidihedral angle  
+
+Returns:  
+>    Contiguity  : Fractional area of grain-grain contact
+## Function set_contiguity  
+
+
+Calculates contiguity, default is VBW86
+
+
+## Function film
 This function calculates Vs/Vs0,Vp/VP0, K/K0, and G/G0
 Based on the model of Walsh, 1969. On input, the aspect
 ratio is the ratio between the minor and major axis 
@@ -37,4 +88,63 @@ Returns:
 >     vs_over_v0     : Normalized shear velocity
 >     vp_over_v0     : Normalized P wave velocity
 >     K_over_K0      : Normalized bulk modulus
->     G_over_G0      : Normalized shear modulus
+>     G_over_G0      : Normalized shear modulus  
+
+## Function tube  
+
+This function calculates the S and P wave velocity reduction
+following the model of Hier-Majumder et al. (2014)  
+Inputs:
+>       meltfrac            : Melt fraction in the rock
+>       contiguity          : contiguity of the rock
+>       Solid.K             : Bulk modulus of solid
+>       Solid.G             : Shear modulus of solid
+>       Solid.rho           : Density of the solid
+>       Solid.nu            : Poisson's ratio of the Solid
+>       Melt.Melt_EOS.K     : Bulk modulus of the melt
+>       Melt.Melt_EOS.rho   : Density of the melt  
+      
+Returns: 
+>       vs_over_v0          : Dimensionless normalized Vs
+>       vp_over_v0          : Dimensionless normalized vp
+>       K_over_K0           : Dimensionless normalized bulk modulus
+>       G_over_G0           : Dimensionless normalized shear modulus  
+
+
+All variables are stored as public attributes to the class.
+
+## Function HH2000_Film  
+This function calculates the S and P wave velocity reduction
+following the model of Paradigm 1 of Hammonds and Humphreys (2000)
+It assumes relaxed, random cuspate melt geometry. See Table 2
+of Hammond and Humphreys (2000) for details.  
+Inputs:   
+
+> meltfrac   : Melt fraction in the rock  
+
+
+Returns:   
+
+
+> vs_over_v0 : Dimnesionless normalized Vs  
+> vp_over_v0 : Dimensionless normalized vp  
+      
+All variables are stored as public attributes to the class
+
+## Function HH2000_combined  
+
+This function calculates the S and P wave velocity reduction
+following the model of Paradigm 2 of Hammonds and Humphreys (2000)
+It assumes relaxed, random cuspate melt geometry. See Table 2
+of Hammond and Humphreys (2000) for details.  
+
+Inputs:  
+
+>       meltfrac   : Melt fraction in the rock  
+
+Returns:   
+>        vs_over_v0 : Dimnesionless normalized Vs
+>        vp_over_v0 : Dimensionless normalized vp  
+
+
+All variables are stored as public attributes to the class
