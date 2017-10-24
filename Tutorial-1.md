@@ -48,6 +48,8 @@ Now, add the legend and axis labels and show the plot
 > plt.ylabel('Contiguity')  
 > plt.show()  
 
+The plot should look like this  
+
 
 
 
