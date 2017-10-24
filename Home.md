@@ -1,5 +1,5 @@
-# MuMaP Forwad
-# Copyright Saswata Hier-Majumder, 2017
+# MuMaPfwd_
+## Copyright Saswata Hier-Majumder, 2017
 ## Royal Holloway University of London  
 
 This module contains classes and functions relevant to calculate the
@@ -7,8 +7,13 @@ effect of melting on the elastic moduli and seismic wave velocities in
 partially molten rocks. To run the demonstrations, a working version of
 Python 2.7.12 or higher, numpy, and matplotlib libraries are required.  
 
-Detailed description for each class is provided within the classes. 
-This is an overview of the classes.  
+To cite MuMap_fwd:
+Please cite these following papers which contain much of the material involved in MuMaP_fwd. Please also see the list of references for a full list of articles or databases used in writing this code.  
+
+* Hier-Majumder, S., Keel, E. B., & Courtier, A. M. (2014). The influence of temperature, bulk composition, and melting on the seismic signature of the low-velocity layer above the transition zone. Journal of Geophysical Research: Solid Earth, 119(2), 971–983. [https://doi.org/10.1002/2013JB010314](https://doi.org/10.1002/2013JB010314)
+* Hier-Majumder, S. (2008). Influence of contiguity on seismic velocities of partially molten aggregates. Journal of Geophysical Research, 113(B12), B12205. [https://doi.org/10.1029/2008JB005662](https://doi.org/10.1029/2008JB005662)  
+
+Detailed description for each class is provided in the wiki pages.
 
 EOS: Contains functions for equations of state for solids and melts.
 This class also contains the PREM model of Dziewonski and Anderson (1984). 
@@ -74,3 +79,5 @@ for more information.
     >>> rock=Poroelasticity(phi=phi1)
     >>> rock.tube()
     >>> plt.show() 
+
+Use the tutorials to try out the different features of MuMap_fwd. The tutorial progress in order of difficulty. The files corresponding to tutorials are named as demox.py, where x is the tutorial number.
