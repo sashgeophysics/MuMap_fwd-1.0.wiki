@@ -26,22 +26,10 @@ Plot the contiguity for these two dihedral angles and do some touch-ups.
 > plt.subplot(2,1,1)  
 > plt.plot(Rock2.meltfrac,Rock2.Contiguity,'-b',linewidth=4)  
 > plt.plot(Rock1.meltfrac,Rock1.Contiguity,'-r', linewidth=4)  
-> plt.fill_between(Rock1.meltfrac,Rock1.Contiguity,Rock2.Contiguity,\  
->                  color='blue',alpha=0.5)  
-> plt.ylim(0.0,1.0)  
-
-We use latex commands in legends using the rc package  
-
-> \# Labels etc.
-> plt.rcParams.update({'font.size': 16})  
-> plt.xlabel('Melt volume fraction')  
-> plt.ylabel('Contiguity')  
-> plt.legend([ r"$\theta = 40^{\mathrm{o}}$", r"$\theta = 5^\mathrm{o}$"])  
-> plt.text(0.01,0.2,r'\textbf(a)',fontsize=22)  
+> ...  
 
 Next, we create two objects for a range of dihedral angles for two values of melt volume fractions. As above, the von Bargen and Waff (1986) model is used to calculate contiguity as a function of the dihedral angle.  
-
-> \#Contiguity as function of dihedral angle  
+ 
 > Rock1=Poroelasticity(theta=np.linspace(5.0,40.0),phi=0.01)  
 > Rock1.set_contiguity()  
 > Rock2=Poroelasticity(theta=np.linspace(5.0,40.0),phi=0.1)  
@@ -52,19 +40,8 @@ Plot contiguity as a function of dihedral angle.
 > plt.subplot(2,1,2)  
 > plt.plot(Rock1.theta,Rock1.Contiguity,'-b', linewidth=4)  
 > plt.plot(Rock2.theta,Rock2.Contiguity,'-r',linewidth=4)  
-> plt.fill_between(Rock1.theta,Rock1.Contiguity,Rock2.Contiguity,\  
->                  color='green',alpha=0.5)  
-> plt.ylim(0.0,1.0)  
 
-Create Labels and axis titles  
-
-> plt.rcParams.update({'font.size': 16})  
-> plt.xlabel('Dihedral angle')  
-> plt.ylabel('Contiguity')  
-> plt.legend([ r"$\phi = 0.01$", r"$\phi = 0.1$"],loc=4)  
-> plt.text(7.0,0.8,r'\textbf(b)',fontsize=22)  
-
-The plot should look like the following:  
+Create Labels and axis titles. The plot should look like the following:  
 
 [[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_1_tutorial5.png]]  
 
@@ -74,6 +51,7 @@ In the next figure, we use the tube functions to calculate the elastic parameter
 > #velocity as function of melt fraction  
 > Rock1=Poroelasticity(theta=5.0,phi=np.linspace(1.0e-3,0.1))  
 > Rock1.set_contiguity()  
+
 To calculate the elastic parameters, we call the function tube  
 
 > Rock1.tube()  
@@ -92,26 +70,8 @@ Plot the normalized seismic velocities as a function of melt volume fractions. T
 > plt.plot(Rock1.meltfrac,Rock1.vs_over_v0,'-r', linewidth=4)  
 > plt.plot(Rock2.meltfrac,Rock2.vp_over_v0,'--b',linewidth=4)  
 > plt.plot(Rock1.meltfrac,Rock1.vp_over_v0,'--r', linewidth=4)  
-> plt.ylim(0.5,1.0)  
-> plt.xlim(0.0,0.1)  
 
-Create labels for the plots  
-
-
-> plt.rcParams.update({'font.size': 16})  
-> plt.xlabel('Melt volume fraction')  
-> plt.ylabel(r'$V/V_0$')  
-> plt.legend([ r"$\theta = 40^{\mathrm{o}}$", r"$\theta = 5^\mathrm{o}$"],loc=3)  
-> plt.text(0.005,0.9,r'\textbf(a)',fontsize=22)  
-> plt.plot(np.linspace(0.04,0.045,10),np.zeros(10)+0.65,'--b',linewidth=4)  
-> plt.plot(np.linspace(0.04,0.045,10),np.zeros(10)+0.63,'--r',linewidth=4)  
-> plt.plot(np.linspace(0.04,0.045,10),np.zeros(10)+0.59,'-b',linewidth=4)  
-> plt.plot(np.linspace(0.04,0.045,10),np.zeros(10)+0.57,'-r',linewidth=4)  
-> plt.text(0.048,0.63,r'$V_P/V_0$')  
-> plt.text(0.048,0.56,r'$V_S/V_0$')  
-
-Next, create two objects with an array of dihedral angle values for two fixed values of melt volume fraction.  
-
+Create labels for the plots. Next, create two objects with an array of dihedral angle values for two fixed values of melt volume fraction.  
 
 > Rock1=Poroelasticity(theta=np.linspace(5.0,40.0),phi=0.01)  
 > Rock1.set_contiguity()  
@@ -127,7 +87,7 @@ Create the plots
 > plt.plot(Rock2.theta,Rock2.vs_over_v0,'-r',linewidth=4)  
 > plt.plot(Rock1.theta,Rock1.vp_over_v0,'--b', linewidth=4)  
 > plt.plot(Rock2.theta,Rock2.vp_over_v0,'--r',linewidth=4)  
-> plt.ylim(0.5,1.0)  
+> ...  
 
 Create annotations and axis labels for the plots. The finished plot should look like this
 
@@ -165,4 +125,26 @@ The plot should look like the following figure
 
 Print out some values at constant melt fractions for comparison between the different models
 
-
+> `=================================================================`  
+> `Bulk and shear Moduli of solid (GPa:) 130.652620353 67.7113793745`  
+> `Bulk Modulus of Melt (GPa): 39.9759954306`  
+> `Density of solid and melt (kg/m^3): 3376.87920264 3000.0`  
+> `=================================================================`  
+> `===================================================================`  
+> `For a dihedral angle and melt fraction of 5.0 0.01`  
+> `Vs/V0 and VP/V0 are: 0.963181397387 0.97949262377`  
+> `===================================================================`  
+> `For a dihedral angle and melt fraction of 40.0 0.01`  
+> `Vs/V0 and VP/V0 are: 0.977922623834 0.985910122156`  
+> `===================================================================`  
+> `===================================================================`  
+> `For a dihedral angle and melt fraction of 20.0 0.01`  
+> `Vs/V0 and VP/V0 are: 0.971017471259 0.982837471477`  
+> `===================================================================`  
+> `For a film aspect ratio and melt fraction of 0.1 0.01`  
+> `Vs/V0 and VP/V0 are: 0.986091743571 0.98981004531`  
+> `===================================================================`  
+> `===================================================================`  
+> `For a film aspect ratio and melt fraction of 0.01 0.01`  
+> `Vs/V0 and VP/V0 are: 0.904539910984 0.95587341922`  
+> `===================================================================`  
