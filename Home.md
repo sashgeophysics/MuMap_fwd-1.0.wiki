@@ -16,7 +16,47 @@ Python 2.7.12 or higher, numpy, and matplotlib libraries are required.
 This should execute the file and create a plot.  
 
 Go to the Project wiki pages and work through the tutorials. Each tutorial is associated with a demo file. The in-line documentation within the source files is explained in detail in the wiki file. 
+### Example1:   
+Plot Vinet equation of state of MORB using parameters  
+from Guillot and Sator(2007), run demo2.py for more plots  
 
+    >>> from mumap_fwd import *
+    >>> import matplotlib.pylab as plt
+    >>> rho1=np.linspace(2800.0,4000.0)
+    >>> melt1=Melt(melt_comp=2,rho=rho1)
+    >>> melt1.Melt_EOS.Vinet()
+    >>> plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)
+    >>> plt.show()
+
+### Example 2:  
+Plot the Vs/V0 as a function of melt fraction. In this case  
+all the melt resides in films of aspect ratio 0.01. This uses the formulation  
+of Walsh, 1969   
+
+    >>> from mumap_fwd import*
+    >>> import matplotlib.pylab as plt
+    >>> phi=np.linspace(1.0e-3,0.15)
+    >>> rock=Poroelasticity(phi=phi)
+    >>> rock.Melt=Melt(rho=3200.0)
+    >>> rock.film(aspect=0.01)
+    >>> plt.plot(rock.meltfrac,rock.vs_over_v0)
+    >>> plt.show()
+
+### Example 3:
+Plot Vs/V0 as a function of melt fraction. In this case, the melt geometry  
+is calculated from von Bargen and Waff (1986) and the effective elastic  
+moduli are calculated following Hier-Majumder et al. (2014). Run demo4.py  
+for more information.     
+
+>     from mumap_fwd import *
+>     import matplotlib.pylab as plt
+>     phi1=np.linspace(1.0e-3,0.15)
+>     rock=Poroelasticity(phi=phi1)
+>     rock.tube()
+>     plt.plot(rock.meltfrac,rock.vs_over_v0)  
+>     plt.show() 
+
+Use the tutorials to try out the different features of MuMap_fwd. The tutorial progress in order of difficulty. The files corresponding to tutorials are named as demox.py, where x is the tutorial number
 ## To cite MuMap_fwd:  
 
 Please cite these following papers which contain much of the material involved in MuMaP_fwd. Please also see the list of references for a full list of articles or databases used in writing this code.  
@@ -54,44 +94,4 @@ three choices of contiguity models, see the docstrings for more information.
 The default model is von Bargen and Waff, which allows for variation
 in the dihedral angle. Do not use this model for higher melt fractions.   
 
-### Example1:   
-Plot Vinet equation of state of MORB using parameters  
-from Guillot and Sator(2007), run demo2.py for more plots  
-
-    >>> from mumap_fwd import *
-    >>> import matplotlib.pylab as plt
-    >>> rho1=np.linspace(2800.0,4000.0)
-    >>> melt1=Melt(melt_comp=2,rho=rho1)
-    >>> melt1.Melt_EOS.Vinet()
-    >>> plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)
-    >>> plt.show()
-
-### Example 2:  
-Plot the Vs/V0 as a function of melt fraction. In this case  
-all the melt resides in films of aspect ratio 0.01. This uses the formulation  
-of Walsh, 1969   
-
-    >>> from mumap_fwd import*
-    >>> import matplotlib.pylab as plt
-    >>> phi=np.linspace(1.0e-3,0.15)
-    >>> rock=Poroelasticity(phi=phi)
-    >>> rock.Melt=Melt(rho=3200.0)
-    >>> rock.film(aspect=0.01)
-    >>> plt.plot(rock.meltfrac,rock.vs_over_v0)
-    >>> plt.show()
-
-### Example 3:
-Plot Vs/V0 as a function of melt fraction. In this case, the melt geometry  
-is calculated from von Bargen and Waff (1986) and the effective elastic  
-moduli are calculated following Hier-Majumder et al. (2014). Run demo4.py  
-for more information.     
-
-    >>> from mumap_fwd import *
-    >>> import matplotlib.pylab as plt
-    >>> phi1=np.linspace(1.0e-3,0.15)
-    >>> rock=Poroelasticity(phi=phi1)
-    >>> rock.tube()
-    >>> plt.plot(rock.meltfrac,rock.vs_over_v0)  
-    >>> plt.show() 
-
-Use the tutorials to try out the different features of MuMap_fwd. The tutorial progress in order of difficulty. The files corresponding to tutorials are named as demox.py, where x is the tutorial number.
+.
