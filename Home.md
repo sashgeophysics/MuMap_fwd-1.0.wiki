@@ -53,7 +53,7 @@ Plot the Vs/V0 as a function of melt fraction. In this case
 all the melt resides in films of aspect ratio 0.01. This uses the formulation  
 of Walsh, 1969   
 
->>> from mumap import*
+    >>> from mumap import*
     >>> import matplotlib.pylab as plt
     >>> phi=np.linspace(1.0e-3,0.15)
     >>> rock=Poroelasticity(phi=phi)
