@@ -1,4 +1,4 @@
-This tutorial demonstrates a second functionality of MuMap_fwd, plotting equations of state for different basaltic melts.   
+This tutorial demonstrates a second functionality of MuMap_fwd, plotting equations of state for different basaltic melts. The Python file for this tutorial is [demo2.py](https://github.com/sashgeophysics/MuMap_fwd/blob/master/demo2.py). 
 
 > \# This script plots the density of various silicic  
 > \# melts as a function of pressure.  
