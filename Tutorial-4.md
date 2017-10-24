@@ -36,6 +36,9 @@ Calculate the seismic properties by calling the function tube and make the plots
 > plt.plot(Basalt.meltfrac,Basalt.vs_over_v0,'--r')  
 > plt.show()  
 
+Creates this output  
+
+[[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_1_tutorial4.png]]
 
 Finally, print out the Poisson's ratio of the solid calculated from the PREM model. Look at the documentation for the other parameters that are also calculated by calling the Solid object.  
 
