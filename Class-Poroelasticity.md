@@ -148,3 +148,14 @@ Returns:
 
 
 All variables are stored as public attributes to the class
+
+Links to references:  
+* Hier-Majumder, S., Keel, E. B., & Courtier, A. M. (2014). The influence of temperature, bulk composition, and melting on the seismic signature of the low-velocity layer above the transition zone. Journal of Geophysical Research: Solid Earth, 119(2), 971–983. [https://doi.org/10.1002/2013JB010314](https://doi.org/10.1002/2013JB010314)
+* Wimert, J., & Hier-Majumder, S. (2012). A three-dimensional microgeodynamic model of melt geometry in the Earth’s deep interior. Journal of Geophysical Research, 117(B4), B04203. [https://doi.org/10.1029/2011JB009012](https://doi.org/10.1029/2011JB009012)
+* Hier-Majumder, S. (2008). Influence of contiguity on seismic velocities of partially molten aggregates. Journal of Geophysical Research, 113(B12), B12205. [https://doi.org/10.1029/2008JB005662](https://doi.org/10.1029/2008JB005662)
+*  Hier-Majumder, S., Ricard, Y., & Bercovici, D. (2006). Role of grain boundaries in magma migration and storage. Earth and Planetary Science Letters, 248(3–4), 735–749. [https://doi.org/10.1016/j.epsl.2006.06.015](https://doi.org/10.1016/j.epsl.2006.06.015)
+* Takei, Y. (2002). Effect of pore geometry on VP/VS : From equilibrium geometry to crack. Journal of Geophysical Research, 107(B2). [https://doi.org/10.1029/2001JB000522](https://doi.org/10.1029/2001JB000522)
+* Hammond, W. C., & Humphreys, E. D. (2000). Upper mantle seismic wave velocity: Effects of realistic partial melt geometries. Journal of Geophysical Research : Solid Earth, 105(B5), 10975–10986. [https://doi.org/10.1029/2000JB900041](https://doi.org/10.1029/2000JB900041)
+* Takei, Y. (1998). Constitutive Mechanical Relations of Solid-Liquid Composites in Terms of Grain-Boundary Contiguity. Journal of Geophysical Research, 133(B8), 18183–18203. [https://doi.org/10.1029/98JB01489](https://doi.org/10.1029/98JB01489)
+* von Bargen, N., & Waff, H. S. (1986). Permeabilities, Interfacial Areas and Curvatures of Partially Molten Systems: Results of Numerical Computations of Equilibrium Microstructures. Journal of Geophysical Research, 91(B9), 9261–9276. [https://doi.org/10.1029/JB091iB09p09261](https://doi.org/10.1029/JB091iB09p09261)
+* Walsh, J. B. (1969). New analysis of attenuation in partially melted rock. Journal of Geophysical Research, 74(17), 4333–4337. [https://doi.org/10.1029/JB074i017p04333](https://doi.org/10.1029/JB074i017p04333)
