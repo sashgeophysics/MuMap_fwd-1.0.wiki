@@ -50,4 +50,4 @@ Next we repeat the same process to calculate and plot `V_P/V_0`. The plots could
 > plt.title('Vs/V0 and Vp/V0for melt films of different aspect ratios')  
 > plt.show()  
 The resulting plot should look like
-[]
+[[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_1_tutorial3.png]]
