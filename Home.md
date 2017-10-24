@@ -7,11 +7,24 @@ effect of melting on the elastic moduli and seismic wave velocities in
 partially molten rocks. To run the demonstrations, a working version of
 Python 2.7.12 or higher, numpy, and matplotlib libraries are required.  
 
-To cite MuMap_fwd:
+## Quick start guide
+* Download the files from GitHub as a zipped file
+* Extract the files
+* Open a terminal or your preferred mode of running python and type in  
+>python demo1.py  
+
+This should execute the file and create a plot.  
+
+Go to the Project wiki pages and work through the tutorials. Each tutorial is associated with a demo file. The in-line documentation within the source files is explained in detail in the wiki file. 
+
+## To cite MuMap_fwd:  
+
 Please cite these following papers which contain much of the material involved in MuMaP_fwd. Please also see the list of references for a full list of articles or databases used in writing this code.  
 
 * Hier-Majumder, S., Keel, E. B., & Courtier, A. M. (2014). The influence of temperature, bulk composition, and melting on the seismic signature of the low-velocity layer above the transition zone. Journal of Geophysical Research: Solid Earth, 119(2), 971–983. [https://doi.org/10.1002/2013JB010314](https://doi.org/10.1002/2013JB010314)
 * Hier-Majumder, S. (2008). Influence of contiguity on seismic velocities of partially molten aggregates. Journal of Geophysical Research, 113(B12), B12205. [https://doi.org/10.1029/2008JB005662](https://doi.org/10.1029/2008JB005662)  
+
+## Brief description  
 
 Detailed description for each class is provided in the wiki pages.
 
@@ -73,11 +86,12 @@ is calculated from von Bargen and Waff (1986) and the effective elastic
 moduli are calculated following Hier-Majumder et al. (2014). Run demo4.py  
 for more information.     
 
-    >>> from mumap import *
+    >>> from mumap_fwd import *
     >>> import matplotlib.pylab as plt
     >>> phi1=np.linspace(1.0e-3,0.15)
     >>> rock=Poroelasticity(phi=phi1)
     >>> rock.tube()
+    >>> plt.plot(rock.meltfrac,rock.vs_over_v0)  
     >>> plt.show() 
 
 Use the tutorials to try out the different features of MuMap_fwd. The tutorial progress in order of difficulty. The files corresponding to tutorials are named as demox.py, where x is the tutorial number.
