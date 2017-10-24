@@ -32,7 +32,7 @@ Returns:
 
 >    Contiguity  : Fractional area of grain-grain contact  
 
-Reference: [Wimert & Hier-Majumder (2012)(https://doi.org/10.1029/2011JB009012)  
+Reference: [Wimert & Hier-Majumder (2012)](https://doi.org/10.1029/2011JB009012)  
 
 ## Function HMRB06  
 This function returns the two dimensional
@@ -67,7 +67,7 @@ Parameters:
 Returns:  
 >    Contiguity  : Fractional area of grain-grain contact  
 
-Reference: [von Bargen, N., & Waff, H. S. (1986)](https://doi.org/10.1029/JB091iB09p09261)  
+Reference: [von Bargen & Waff  (1986)](https://doi.org/10.1029/JB091iB09p09261)  
 
 ## Function set_contiguity  
 
@@ -158,6 +158,7 @@ Returns:
 >        vs_over_v0 : Dimnesionless normalized Vs
 >        vp_over_v0 : Dimensionless normalized vp  
 
+Reference: [Hammond & Humphreys (2000)](https://doi.org/10.1029/2000JB900041)   
 
 All variables are stored as public attributes to the class
 
