@@ -50,7 +50,7 @@ Now, add the legend and axis labels and show the plot
 
 The plot should look like this  
 
-[[ MuMap_fwd/figure_1.png ]]
+[[https://github.com/sashgeophysics/MuMap_fwd/blob/docs/figure_1.png]]
 
 
 
