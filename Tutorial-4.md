@@ -1,4 +1,6 @@
-This script demonstrates reduction of shear and P waves by melt tubes, as a function of melt fraction. First, the license block and imports.
+This script demonstrates reduction of shear and P waves by melt tubes, as a function of melt fraction. The source code for this tutorial is [demo4.py](https://github.com/sashgeophysics/MuMap_fwd/blob/master/demo4.py).  
+
+First, the license block and imports.
 
 > \# This script calculates shear and P wave speed reduction  
 > \# as a function of melt volume fraction for melt tubes with  
