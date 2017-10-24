@@ -1,4 +1,6 @@
-In this tutorial, we will use the functions of the class poroelasticity to calculate the reduction in shear and P wave speeds for different types of melt geometries. First the license block and imports:
+In this tutorial, we will use the functions of the class poroelasticity to calculate the reduction in shear and P wave speeds for different types of melt geometries. The source code for this tutorial is [demo3.py](https://github.com/sashgeophysics/MuMap_fwd/blob/master/demo3.py).  
+
+First the license block and imports:
 
 >  \# This script calculates the reduction in Vp and Vs due   
 >  \# to melt film inclusions. Three different values  
