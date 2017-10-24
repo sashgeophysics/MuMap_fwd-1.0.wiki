@@ -68,26 +68,26 @@ Please cite these following papers which contain much of the material involved i
 
 Detailed description for each class is provided in the wiki pages.
 
-EOS: Contains functions for equations of state for solids and melts.
+[EOS](https://github.com/sashgeophysics/MuMap_fwd/wiki/Class-EOS): Contains functions for equations of state for solids and melts.
 This class also contains the PREM model of Dziewonski and Anderson (1984). 
 To initiate this class for a given material known values of some paramters 
 need to be provided. In most cases, this class will be initiated from
 either the Solid or the Melt class, which contain default values for the 
 parameters.  
 
-Solid: This class contains a number of variables and functions relating
+[Solid](https://github.com/sashgeophysics/MuMap_fwd/wiki/Class-Solid): This class contains a number of variables and functions relating
 to the properties of the solid. All of the parameters are provided with
 a default value. See the docstring for more details. By default, this class 
 uses the PREM model to evaluate the elastic properties corresponding to the
 depth parameter provided during instantiation.  
 
-Melt: This class contains physical paramters for calculating the EOS of the
+[Melt](https://github.com/sashgeophysics/MuMap_fwd/wiki/Class-Melt): This class contains physical paramters for calculating the EOS of the
 melt. It also defaults to a dihedral angle of 15 degrees. The choice
 of parameters for the EOS are set by the variable melt_comp. Please
 see the docstring for __init__ for a full description of the currently
 available choices.  
 
-Poroelasticity:  This class contains functions for calculating effective
+[Poroelasticity](https://github.com/sashgeophysics/MuMap_fwd/wiki/Class-Poroelasticity):  This class contains functions for calculating effective
 elastic properties for a given melt fraction and physical properties
 of the solid and the melt, contained in those classes. This class contains
 three choices of contiguity models, see the docstrings for more information.
