@@ -15,7 +15,7 @@ Python 2.7.12 or higher, numpy, and matplotlib libraries are required.
 
 This should execute the file and create a plot.  
 
-Go to the Project wiki pages and work through the tutorials. Each tutorial is associated with a demo file. The in-line documentation within the source files is explained in detail in the wiki file. 
+Go to the Project wiki pages and work through the tutorials. Each tutorial is associated with a demo file. The in-line documentation within the source files is explained in detail in the wiki file. You can also cut and paste the following code snippets into your python terminal to get a quick sample of MuMaP_fwd.  
 ### Example1:   
 Plot Vinet equation of state of MORB using parameters  
 from Guillot and Sator(2007), run demo2.py for more plots  
