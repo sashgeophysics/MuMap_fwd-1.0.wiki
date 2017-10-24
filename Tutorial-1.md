@@ -50,7 +50,7 @@ Now, add the legend and axis labels and show the plot
 
 The plot should look like this  
 
-![]( MuMap_fwd/figure_1.png )
+![Figure]( MuMap_fwd/figure_1.png )
 
 
 
