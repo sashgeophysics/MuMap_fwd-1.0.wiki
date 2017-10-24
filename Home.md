@@ -1,6 +1,6 @@
-MuMaP Forwad
-Copyright Saswata Hier-Majumder, 2017
-Royal Holloway University of London  
+# MuMaP Forwad
+# Copyright Saswata Hier-Majumder, 2017
+## Royal Holloway University of London  
 
 This module contains classes and functions relevant to calculate the
 effect of melting on the elastic moduli and seismic wave velocities in 
@@ -36,11 +36,11 @@ three choices of contiguity models, see the docstrings for more information.
 The default model is von Bargen and Waff, which allows for variation
 in the dihedral angle. Do not use this model for higher melt fractions.   
 
-Example1:   
+### Example1:   
 Plot Vinet equation of state of MORB using parameters  
 from Guillot and Sator(2007), run demo2.py for more plots  
 
-    >>> from mumap import *
+    >>> from mumap_fwd import *
     >>> import matplotlib.pylab as plt
     >>> rho1=np.linspace(2800.0,4000.0)
     >>> melt1=Melt(melt_comp=2,rho=rho1)
@@ -48,12 +48,12 @@ from Guillot and Sator(2007), run demo2.py for more plots
     >>> plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)
     >>> plt.show()
 
-Example 2:  
+### Example 2:  
 Plot the Vs/V0 as a function of melt fraction. In this case  
 all the melt resides in films of aspect ratio 0.01. This uses the formulation  
 of Walsh, 1969   
 
-    >>> from mumap import*
+    >>> from mumap_fwd import*
     >>> import matplotlib.pylab as plt
     >>> phi=np.linspace(1.0e-3,0.15)
     >>> rock=Poroelasticity(phi=phi)
@@ -61,3 +61,9 @@ of Walsh, 1969
     >>> rock.film(aspect=0.01)
     >>> plt.plot(rock.meltfrac,rock.vs_over_v0)
     >>> plt.show()
+
+### Example 3:
+Plot Vs/V0 as a function of melt fraction. In this case, the melt geometry  
+is calculated from von Bargen and Waff (1986) and the effective elastic  
+moduli are calculated following Hier-Majumder et al. (2014). Run demo4.py  
+for more information.     
