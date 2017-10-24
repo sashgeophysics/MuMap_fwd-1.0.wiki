@@ -48,3 +48,16 @@ from Guillot and Sator(2007), run demo2.py for more plots
     >>> plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)
     >>> plt.show()
 
+Example 2:  
+Plot the Vs/V0 as a function of melt fraction. In this case  
+all the melt resides in films of aspect ratio 0.01. This uses the formulation  
+of Walsh, 1969   
+
+>>> from mumap import*
+    >>> import matplotlib.pylab as plt
+    >>> phi=np.linspace(1.0e-3,0.15)
+    >>> rock=Poroelasticity(phi=phi)
+    >>> rock.Melt=Melt(rho=3200.0)
+    >>> rock.film(aspect=0.01)
+    >>> plt.plot(rock.meltfrac,rock.vs_over_v0)
+    >>> plt.show()
