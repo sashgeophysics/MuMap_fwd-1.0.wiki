@@ -34,5 +34,17 @@ elastic properties for a given melt fraction and physical properties
 of the solid and the melt, contained in those classes. This class contains
 three choices of contiguity models, see the docstrings for more information.
 The default model is von Bargen and Waff, which allows for variation
-in the idhedral angle. Do not use this model for higher melt fractions.  
+in the dihedral angle. Do not use this model for higher melt fractions.   
+
+Example1:   
+Plot Vinet equation of state of MORB using parameters  
+from Guillot and Sator(2007), run demo2.py for more plots  
+
+    >>> from mumap import *
+    >>> import matplotlib.pylab as plt
+    >>> rho1=np.linspace(2800.0,4000.0)
+    >>> melt1=Melt(melt_comp=2,rho=rho1)
+    >>> melt1.Melt_EOS.Vinet()
+    >>> plt.plot(melt1.Melt_EOS.P/1.0e9,melt1.Melt_EOS.rho)
+    >>> plt.show()
 
