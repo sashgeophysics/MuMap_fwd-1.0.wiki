@@ -1,6 +1,6 @@
 This script calculates and compares the reduction in
  Vp and Vs for different melt geometries. This is an example
- of advanced usage of MuMaP_fwd.
+ of advanced usage of MuMaP_fwd. The source code for this tutorial is [demo5.py](https://github.com/sashgeophysics/MuMap_fwd/blob/master/demo5.py).  
 
 
 > \# Copyright Saswata Hier-Majumder, 2017
