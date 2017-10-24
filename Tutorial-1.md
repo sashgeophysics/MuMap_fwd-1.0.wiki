@@ -1,4 +1,8 @@
-This first tutorial outlines a few simple functions of MuMaP_fwd, comparison between contiguity, the fractional area of grain-grain contact between 3 different models.  
+This first tutorial outlines a few simple functions of MuMaP_fwd, comparison between contiguity, the fractional area of grain-grain contact between 3 different models. The python file for this tutorial is [demo1.py](https://github.com/sashgeophysics/MuMap_fwd/blob/master/demo1.py).  To run the code simply type the following command on your python terminal.  
+
+> python demo1.py  
+
+The rest of the page explains the content of this file.   
 
 This is the header. Besides importing mumap_fwd, we also need to import matplotlib.pylab for the plots.  
 
