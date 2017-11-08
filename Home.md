@@ -93,5 +93,3 @@ of the solid and the melt, contained in those classes. This class contains
 three choices of contiguity models, see the docstrings for more information.
 The default model is von Bargen and Waff, which allows for variation
 in the dihedral angle. Do not use this model for higher melt fractions.   
-
-.
